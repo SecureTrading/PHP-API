@@ -1,0 +1,15 @@
+{
+  "name" : "securetrading/unittest",
+  "version" : "4.0.4",
+  "description" : "Secure Trading's unittest package providing helper methods/classes for writing testing with PHPUnit.",
+  "license" : "MIT",
+  "require" : {
+    "php" : "^8.2",
+    "phpunit/phpunit": "^9.6"
+  },
+  "autoload" : {
+    "psr-4" : {
+      "Securetrading\\Unittest\\" : "src/"
+    }
+  }
+}

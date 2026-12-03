@@ -1,0 +1,17 @@
+{
+  "name" : "securetrading/loader",
+  "version" : "2.0.2",
+  "description" : "Secure Trading's Loader package.",
+  "license" : "MIT",
+  "require" : {
+    "php" : "^8.2"
+  },
+  "require-dev" : {
+    "securetrading/unittest" : "^4.0"
+  },
+  "autoload" : {
+    "psr-4" : {
+      "Securetrading\\Loader\\" : "src/"
+    }
+  }
+}

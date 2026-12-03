@@ -1,0 +1,16 @@
+{
+  "name" : "securetrading/data",
+  "description" : "Secure Trading's Data package.  Contains getters/setters/deleters for a data object and allows extending classes to define validation methods for specific data keys.",
+  "license" : "MIT",
+  "require" : {
+    "php" : "^8.2.0"
+  },
+  "require-dev" : {
+    "securetrading/unittest" : "^4.0"
+  },
+  "autoload" : {
+    "psr-4" : {
+      "Securetrading\\Data\\" : "src/"
+    }
+  }
+}
