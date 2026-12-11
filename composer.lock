@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0ec08c9fc6a8b0384549812dac884867",
+    "content-hash": "207302691396bf20446680d9788a4600",
     "packages": [
         {
             "name": "psr/log",
@@ -58,20 +58,20 @@
         },
         {
             "name": "securetrading/data",
-            "version": "3.0.2",
+            "version": "3.0.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/SecureTrading/PHP-Data.git",
-                "reference": "c7a7afcb0bf705c01ff9c0dd9979096f019fe61c"
+                "reference": "a2218d4d3189d4172d7a32003e8fe9a23d6fca39"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/SecureTrading/PHP-Data/zipball/c7a7afcb0bf705c01ff9c0dd9979096f019fe61c",
-                "reference": "c7a7afcb0bf705c01ff9c0dd9979096f019fe61c",
+                "url": "https://api.github.com/repos/SecureTrading/PHP-Data/zipball/a2218d4d3189d4172d7a32003e8fe9a23d6fca39",
+                "reference": "a2218d4d3189d4172d7a32003e8fe9a23d6fca39",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.2.0"
+                "php": "^8.1.0"
             },
             "require-dev": {
                 "securetrading/unittest": "^4.0"
@@ -89,9 +89,9 @@
             "description": "Secure Trading's Data package.  Contains getters/setters/deleters for a data object and allows extending classes to define validation methods for specific data keys.",
             "support": {
                 "issues": "https://github.com/SecureTrading/PHP-Data/issues",
-                "source": "https://github.com/SecureTrading/PHP-Data/tree/3.0.2"
+                "source": "https://github.com/SecureTrading/PHP-Data/tree/3.0.3"
             },
-            "time": "2026-02-13T07:57:31+00:00"
+            "time": "2026-12-11T09:27:19+00:00"
         },
         {
             "name": "securetrading/exception",
@@ -129,20 +129,20 @@
         },
         {
             "name": "securetrading/http",
-            "version": "4.0.1",
+            "version": "4.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/SecureTrading/PHP-Http.git",
-                "reference": "4154e126eca5d99b3a1d742898b0b96a5aba29d8"
+                "reference": "f97b716c6874b56fe43266b344192649bbbec9f5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/SecureTrading/PHP-Http/zipball/4154e126eca5d99b3a1d742898b0b96a5aba29d8",
-                "reference": "4154e126eca5d99b3a1d742898b0b96a5aba29d8",
+                "url": "https://api.github.com/repos/SecureTrading/PHP-Http/zipball/f97b716c6874b56fe43266b344192649bbbec9f5",
+                "reference": "f97b716c6874b56fe43266b344192649bbbec9f5",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.2",
+                "php": "^8.1",
                 "psr/log": "^3.0",
                 "securetrading/exception": "^1.0.1",
                 "securetrading/ioc": "^3.0"
@@ -163,26 +163,26 @@
             "description": "Secure Trading's HTTP package - provides a generic HTTP interface and an implementation that uses cURL.  Supports logic for retries; SSL verification; etc.",
             "support": {
                 "issues": "https://github.com/SecureTrading/PHP-Http/issues",
-                "source": "https://github.com/SecureTrading/PHP-Http/tree/4.0.1"
+                "source": "https://github.com/SecureTrading/PHP-Http/tree/4.0.2"
             },
-            "time": "2026-02-13T09:16:30+00:00"
+            "time": "2026-12-11T11:44:50+00:00"
         },
         {
             "name": "securetrading/ioc",
-            "version": "3.0.3",
+            "version": "3.0.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/SecureTrading/PHP-IoC.git",
-                "reference": "d32decb1c51a1282c128d6c768eb679936cf0250"
+                "reference": "f20011f48c8937cff8811a26f8bb739f5397dfce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/SecureTrading/PHP-IoC/zipball/d32decb1c51a1282c128d6c768eb679936cf0250",
-                "reference": "d32decb1c51a1282c128d6c768eb679936cf0250",
+                "url": "https://api.github.com/repos/SecureTrading/PHP-IoC/zipball/f20011f48c8937cff8811a26f8bb739f5397dfce",
+                "reference": "f20011f48c8937cff8811a26f8bb739f5397dfce",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.2",
+                "php": "^8.1",
                 "securetrading/exception": "^1.0"
             },
             "require-dev": {
@@ -202,26 +202,26 @@
             "description": "Secure Trading's Inversion of Control (IoC) package.",
             "support": {
                 "issues": "https://github.com/SecureTrading/PHP-IoC/issues",
-                "source": "https://github.com/SecureTrading/PHP-IoC/tree/3.0.3"
+                "source": "https://github.com/SecureTrading/PHP-IoC/tree/3.0.4"
             },
-            "time": "2026-06-11T12:25:15+00:00"
+            "time": "2026-12-11T08:55:37+00:00"
         },
         {
             "name": "securetrading/loader",
-            "version": "2.0.2",
+            "version": "2.0.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/SecureTrading/PHP-Loader.git",
-                "reference": "16d582728694fa5ab807af20ec5fc47be4445724"
+                "reference": "9e52238fb9dbd4427a72c8e32b6ed659e6188ff6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/SecureTrading/PHP-Loader/zipball/16d582728694fa5ab807af20ec5fc47be4445724",
-                "reference": "16d582728694fa5ab807af20ec5fc47be4445724",
+                "url": "https://api.github.com/repos/SecureTrading/PHP-Loader/zipball/9e52238fb9dbd4427a72c8e32b6ed659e6188ff6",
+                "reference": "9e52238fb9dbd4427a72c8e32b6ed659e6188ff6",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.2"
+                "php": "^8.1"
             },
             "require-dev": {
                 "securetrading/unittest": "^4.0"
@@ -239,26 +239,26 @@
             "description": "Secure Trading's Loader package.",
             "support": {
                 "issues": "https://github.com/SecureTrading/PHP-Loader/issues",
-                "source": "https://github.com/SecureTrading/PHP-Loader/tree/2.0.2"
+                "source": "https://github.com/SecureTrading/PHP-Loader/tree/2.0.3"
             },
-            "time": "2026-02-13T08:40:20+00:00"
+            "time": "2026-12-11T10:15:20+00:00"
         },
         {
             "name": "securetrading/log",
-            "version": "4.0.2",
+            "version": "4.0.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/SecureTrading/PHP-Log.git",
-                "reference": "cb3978fdfc34ae7983b525c7b8199639b66e26b6"
+                "reference": "90bf1e514e6c87fdacc599b8d2638fec41f22fb4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/SecureTrading/PHP-Log/zipball/cb3978fdfc34ae7983b525c7b8199639b66e26b6",
-                "reference": "cb3978fdfc34ae7983b525c7b8199639b66e26b6",
+                "url": "https://api.github.com/repos/SecureTrading/PHP-Log/zipball/90bf1e514e6c87fdacc599b8d2638fec41f22fb4",
+                "reference": "90bf1e514e6c87fdacc599b8d2638fec41f22fb4",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.2",
+                "php": "^8.1",
                 "psr/log": "^3.0",
                 "securetrading/exception": "^1.0",
                 "securetrading/ioc": "^3.0",
@@ -281,9 +281,9 @@
             "description": "Secure Trading's Log package.",
             "support": {
                 "issues": "https://github.com/SecureTrading/PHP-Log/issues",
-                "source": "https://github.com/SecureTrading/PHP-Log/tree/4.0.2"
+                "source": "https://github.com/SecureTrading/PHP-Log/tree/4.0.3"
             },
-            "time": "2026-02-13T10:02:39+00:00"
+            "time": "2026-12-11T10:36:11+00:00"
         }
     ],
     "packages-dev": [
@@ -2071,20 +2071,20 @@
         },
         {
             "name": "securetrading/unittest",
-            "version": "4.0.4",
+            "version": "4.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/SecureTrading/PHP-Unittest.git",
-                "reference": "df2a28095a13caab08a7c257a7ea3933dece374c"
+                "reference": "da6c5b0eb9b35a47cf132eccf286d16fa54c507a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/SecureTrading/PHP-Unittest/zipball/df2a28095a13caab08a7c257a7ea3933dece374c",
-                "reference": "df2a28095a13caab08a7c257a7ea3933dece374c",
+                "url": "https://api.github.com/repos/SecureTrading/PHP-Unittest/zipball/da6c5b0eb9b35a47cf132eccf286d16fa54c507a",
+                "reference": "da6c5b0eb9b35a47cf132eccf286d16fa54c507a",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.2",
+                "php": "^8.1",
                 "phpunit/phpunit": "^9.6"
             },
             "type": "library",
@@ -2100,9 +2100,9 @@
             "description": "Secure Trading's unittest package providing helper methods/classes for writing testing with PHPUnit.",
             "support": {
                 "issues": "https://github.com/SecureTrading/PHP-Unittest/issues",
-                "source": "https://github.com/SecureTrading/PHP-Unittest/tree/4.0.4"
+                "source": "https://github.com/SecureTrading/PHP-Unittest/tree/4.0.5"
             },
-            "time": "2026-02-12T12:47:20+00:00"
+            "time": "2026-12-11T08:30:23+00:00"
         },
         {
             "name": "squizlabs/php_codesniffer",
