@@ -1,6 +1,6 @@
 {
   "name" : "securetrading/stpp_json",
-  "version" : "4.0.10",
+  "version" : "4.0.11",
   "description" : "Secure Trading's JSON API.",
   "license" : "MIT",
   "require" : {

@@ -22,6 +22,7 @@ See examples/ in this repository for an example of how to use this API.
 
 | Version | Changes                                                                                               |
 |---------|-------------------------------------------------------------------------------------------------------|
+| 4.0.11  | PHP 8.1 Compatibility Revert                                                                          |
 | 4.0.10  | Update squizlabs/php_codesniffer to 3.13.6                                                            |
 | 4.0.9   | Widen compatibility of recent deprecations.                                                           |
 | 4.0.8   | Removed deprecated and unused functionality.                                                          |
@@ -43,6 +44,7 @@ See examples/ in this repository for an example of how to use this API.
 
 | Version | Changes                          |
 |---------|----------------------------------|
+| 4.0.11  | PHP 8.1 - 8.2                    |
 | 4.0.10  | PHP 8.1                          |
 | 4.0.9   | PHP 8.1                          |
 | 4.0.8   | PHP 8.2                          |
